@@ -1,8 +1,8 @@
 # Africa Arabia Trade — Companion Page | أفريقيا أرابيا تريد
 
-Bilingual (English / العربية) companion web page hosted on GitHub Pages for **Africa Arabia Trade**, featuring export-grade fresh avocado and vegetable showcases, photo galleries, a direct WhatsApp button, and an inquiry inbox form.
+Bilingual (English / العربية) companion web page hosted on GitHub Pages for **Africa Arabia Trade**, featuring export-grade fresh avocado, vegetable, and rose showcases, photo galleries, a direct WhatsApp button, and an inquiry inbox form.
 
-صفحة مساعدة ثنائية اللغة (الإنجليزية / العربية) مستضافة على GitHub Pages لموقع **Africa Arabia Trade**، تتضمن أقسامًا خاصة بالأفوكادو والخضروات الطازجة المعدة للتصدير، معارض صور، زر تواصل مباشر عبر واتساب، ونموذج رسائل (Inbox).
+صفحة مساعدة ثنائية اللغة (الإنجليزية / العربية) مستضافة على GitHub Pages لموقع **Africa Arabia Trade**، تتضمن أقسامًا خاصة بالأفوكادو والخضروات الطازجة والورود المعدة للتصدير، معارض صور، زر تواصل مباشر عبر واتساب، ونموذج رسائل (Inbox).
 
 ## 🔗 Links & Contact | الروابط والتواصل
 
@@ -15,6 +15,7 @@ Bilingual (English / العربية) companion web page hosted on GitHub Pages f
 - **Bilingual Switcher (EN / AR):** Instant switch between English and Arabic with automatic RTL layout for Arabic.
 - **Avocado Export Showcase & Gallery:** Displays export-grade avocado details alongside the uploaded repository photos (`IMG_20250207_142043.jpg`, `IMG_20250207_142339.jpg`, `IMG_20250207_151938.jpg`).
 - **Fresh Vegetables Showcase & Gallery:** Displays fresh export vegetable details alongside the uploaded repository photos (`IMG-20260111-WA0048.jpg`, `IMG-20260111-WA0049.jpg`, `IMG-20260111-WA0052.jpg`, `IMG-20260111-WA0055.jpg`, `IMG-20260111-WA0057.jpg`, `IMG-20260111-WA0068.jpg`).
+- **Export Roses Showcase & Gallery:** Displays export rose details alongside the uploaded repository photos (`291331.jpg`, `images.jpeg`, `roze-roze.jpg`).
 - **WhatsApp Integration:** Direct one-click chat button with a pre-filled greeting message.
 - **Inbox Contact Form:** Clean inquiry form with local message log and direct email handoff to `africaarabiatrade@gmail.com`.
 
