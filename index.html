@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Africa Arabia Trade — Contact &amp; Gallery | تواصل معنا</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --primary: #0f3d2e;
+      --primary-light: #195c46;
+      --accent: #c89d54;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1da851;
+      --text: #1c242b;
+      --muted: #5c6b77;
+      --border: #e2e8f0;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(15, 61, 46, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 20px 18px 64px;
+    }
+
+    /* Top Bar & Language Switcher */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-mini {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--primary);
+      letter-spacing: 0.02em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      padding: 7px 14px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, #174c3b 65%, #233831 100%);
+      color: #ffffff;
+      border-radius: 24px;
+      padding: 36px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(200, 157, 84, 0.2);
+      color: #f3d59b;
+      border: 1px solid rgba(200, 157, 84, 0.45);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.65rem, 3.5vw, 2.35rem);
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #e2ece8;
+      max-width: 680px;
+      font-size: 1rem;
+      margin-bottom: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      width: 100%;
+      padding: 14px 20px;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-light);
+    }
+
+    /* Sections */
+    .section {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 26px 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .section-header h2 {
+      font-size: 1.35rem;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .photo-card {
+      background: #f9fbfc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 215px;
+      object-fit: cover;
+      display: block;
+      background: #e9eff4;
+    }
+
+    .photo-caption {
+      padding: 10px 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* Contact & Inbox Layout */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 24px;
+    }
+
+    @media (max-width: 780px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .info-box {
+      background: #f8fafb;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .info-item strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .info-item span,
+    .info-item a {
+      font-size: 0.98rem;
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .info-item a:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    .ltr-number {
+      direction: ltr;
+      display: inline-block;
+    }
+
+    /* Form */
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #ffffff;
+      color: var(--text);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 61, 46, 0.12);
+    }
+
+    .form-group textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .status-msg {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .status-msg.success {
+      display: block;
+      background: #e7f8ee;
+      color: #14532d;
+      border: 1px solid #86efac;
+    }
+
+    .status-msg.error {
+      display: block;
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1px solid #fca5a5;
+    }
+
+    /* Inbox Preview List */
+    .inbox-list {
+      margin-top: 20px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .inbox-item {
+      background: #f8fafb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .inbox-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Language Switcher -->
+    <div class="topbar">
+      <div class="brand-mini">AFRICA ARABIA TRADE</div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button type="button" class="lang-btn" id="btn-ar" onclick="setLang('ar')">العربية</button>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <span class="badge" data-i18n="badge">Africa Arabia Trade • Official Support Page</span>
+      <h1 data-i18n="heroTitle">Direct Contact, Photo Gallery &amp; Fast Inbox</h1>
+      <p data-i18n="heroSubtitle">
+        Welcome to the companion hub for Africa Arabia Trade. Browse our latest photos, connect instantly via WhatsApp, or send a direct inquiry to our team.
+      </p>
+      <div class="hero-actions">
+        <a
+          id="whatsapp-top-btn"
+          class="btn btn-whatsapp"
+          href="https://wa.me/971581394112?text=Hello%20Africa%20Arabia%20Trade%2C%20I%20would%20like%20to%20connect."
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="waBtn"
+        >
+          💬 Chat on WhatsApp
+        </a>
+        <a
+          class="btn btn-outline"
+          href="https://africaarabiatrade.blogspot.com/?m=1"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="blogBtn"
+        >
+          🌐 Visit Main Blog
+        </a>
+      </div>
+    </header>
+
+    <!-- Photo Gallery Section -->
+    <section class="section" id="gallery">
+      <div class="section-header">
+        <h2 data-i18n="galleryTitle">Featured Gallery</h2>
+        <p data-i18n="gallerySubtitle">Latest uploaded visuals from Africa Arabia Trade.</p>
+      </div>
+      <div class="gallery-grid">
+        <!-- ჩაანაცვლეთ ზუსტი ფაილის სახელებით თქვენი GitHub რეპოზიტორიიდან -->
+        <article class="photo-card">
+          <img src="./IMG_202502_1.jpg" alt="Africa Arabia Trade Photo 1" loading="lazy" />
+          <div class="photo-caption" data-i18n="photo1">Showcase #1</div>
+        </article>
+        <article class="photo-card">
+          <img src="./IMG_202502_2.jpg" alt="Africa Arabia Trade Photo 2" loading="lazy" />
+          <div class="photo-caption" data-i18n="photo2">Showcase #2</div>
+        </article>
+        <article class="photo-card">
+          <img src="./IMG_202502_3.jpg" alt="Africa Arabia Trade Photo 3" loading="lazy" />
+          <div class="photo-caption" data-i18n="photo3">Showcase #3</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact & Modern Inbox Section -->
+    <section class="section" id="contact">
+      <div class="section-header">
+        <h2 data-i18n="contactTitle">Contact &amp; Direct Inbox</h2>
+        <p data-i18n="contactSubtitle">Reach us directly on WhatsApp, by email, or leave a message in our inbox below.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Direct Contact Info -->
+        <div class="info-box">
+          <div class="info-item">
+            <strong data-i18n="lblBlog">Official Blog</strong>
+            <a href="https://africaarabiatrade.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+              africaarabiatrade.blogspot.com
+            </a>
+          </div>
+          <div class="info-item">
+            <strong data-i18n="lblWhatsapp">WhatsApp</strong>
+            <a href="https://wa.me/971581394112" target="_blank" rel="noopener noreferrer">
+              <span class="ltr-number">+971 58 139 4112</span>
+            </a>
+          </div>
+          <div class="info-item">
+            <strong data-i18n="lblEmail">Email</strong>
+            <a href="mailto:africaarabiatrade@gmail.com">africaarabiatrade@gmail.com</a>
+          </div>
+          <div class="info-item">
+            <strong data-i18n="lblHours">Working Hours</strong>
+            <span data-i18n="valHours">Mon – Sat, 09:00 – 19:00 (GST)</span>
+          </div>
+        </div>
+
+        <!-- Interactive Inbox Form -->
+        <div>
+          <!-- სურვილისამებრ ჩასვით Formspree / Web3Forms ბმული action=""-ში -->
+          <form id="inbox-form" action="" method="POST">
+            <div class="form-group">
+              <label for="sender-name" data-i18n="lblName">Your Name *</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                data-i18n-placeholder="phName"
+                placeholder="e.g. Ahmed / John"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-contact" data-i18n="lblContact">Email or WhatsApp Number *</label>
+              <input
+                type="text"
+                id="sender-contact"
+                name="contact"
+                data-i18n-placeholder="phContact"
+                placeholder="name@example.com or +971..."
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="topic" data-i18n="lblTopic">Subject</label>
+              <select id="topic" name="topic">
+                <option value="Trade Inquiry" data-i18n="opt1">Trade Inquiry</option>
+                <option value="Product / Photos" data-i18n="opt2">Product / Photos</option>
+                <option value="Partnership" data-i18n="opt3">Partnership</option>
+                <option value="Other" data-i18n="opt4">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" data-i18n="lblMsg">Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                data-i18n-placeholder="phMsg"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="submitBtn">✉️ Send Message</button>
+            <div id="status-msg" class="status-msg" role="alert"></div>
+          </form>
+
+          <!-- Local Inbox Log -->
+          <div class="inbox-list" id="inbox-list" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Africa Arabia Trade — <span data-i18n="footerNote">All Rights Reserved.</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const translations = {
+      en: {
+        dir: "ltr",
+        badge: "Africa Arabia Trade • Official Support Page",
+        heroTitle: "Direct Contact, Photo Gallery & Fast Inbox",
+        heroSubtitle:
+          "Welcome to the companion hub for Africa Arabia Trade. Browse our latest photos, connect instantly via WhatsApp, or send a direct inquiry to our team.",
+        waBtn: "💬 Chat on WhatsApp",
+        blogBtn: "🌐 Visit Main Blog",
+        waUrl: "https://wa.me/971581394112?text=Hello%20Africa%20Arabia%20Trade%2C%20I%20would%20like%20to%20connect.",
+        galleryTitle: "Featured Gallery",
+        gallerySubtitle: "Latest uploaded visuals from Africa Arabia Trade.",
+        photo1: "Showcase #1",
+        photo2: "Showcase #2",
+        photo3: "Showcase #3",
+        contactTitle: "Contact & Direct Inbox",
+        contactSubtitle: "Reach us directly on WhatsApp, by email, or leave a message in our inbox below.",
+        lblBlog: "Official Blog",
+        lblWhatsapp: "WhatsApp",
+        lblEmail: "Email",
+        lblHours: "Working Hours",
+        valHours: "Mon – Sat, 09:00 – 19:00 (GST)",
+        lblName: "Your Name *",
+        phName: "e.g. Ahmed / John",
+        lblContact: "Email or WhatsApp Number *",
+        phContact: "name@example.com or +971...",
+        lblTopic: "Subject",
+        opt1: "Trade Inquiry",
+        opt2: "Product / Photos",
+        opt3: "Partnership",
+        opt4: "Other",
+        lblMsg: "Message *",
+        phMsg: "Write your message here...",
+        submitBtn: "✉️ Send Message",
+        footerNote: "All Rights Reserved.",
+        recentHeader: "Recent messages saved on this device:",
+        errRequired: "Please fill in all required fields.",
+        okSent: "Your message has been sent successfully!",
+        okLocal: "Message saved! Opening your email client to send directly to africaarabiatrade@gmail.com..."
+      },
+      ar: {
+        dir: "rtl",
+        badge: "أفريقيا أرابيا تريد • الصفحة الرسمية للتواصل",
+        heroTitle: "تواصل مباشر، معرض الصور وصندوق الرسائل السريع",
+        heroSubtitle:
+          "مرحبًا بكم في الصفحة المساعدة لموقع Africa Arabia Trade. تصفح أحدث الصور، تواصل معنا فورًا عبر واتساب، أو أرسل استفسارك مباشرة إلى فريقنا.",
+        waBtn: "💬 تواصل عبر واتساب",
+        blogBtn: "🌐 زيارة المدونة الرئيسية",
+        waUrl: "https://wa.me/971581394112?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20Africa%20Arabia%20Trade%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%D9%83%D9%85.",
+        galleryTitle: "معرض الصور",
+        gallerySubtitle: "أحدث الصور المرفوعة من Africa Arabia Trade.",
+        photo1: "صورة #1",
+        photo2: "صورة #2",
+        photo3: "صورة #3",
+        contactTitle: "معلومات الاتصال وصندوق الرسائل",
+        contactSubtitle: "تواصل معنا مباشرة عبر واتساب أو البريد الإلكتروني، أو اترك رسالتك في النموذج أدناه.",
+        lblBlog: "المدونة الرسمية",
+        lblWhatsapp: "واتساب",
+        lblEmail: "البريد الإلكتروني",
+        lblHours: "ساعات العمل",
+        valHours: "الإثنين – السبت، 09:00 – 19:00 (توقيت الإمارات)",
+        lblName: "الاسم الكامل *",
+        phName: "مثال: أحمد / محمد",
+        lblContact: "البريد الإلكتروني أو رقم الواتساب *",
+        phContact: "name@example.com أو +971...",
+        lblTopic: "الموضوع",
+        opt1: "استفسار تجاري",
+        opt2: "المنتجات / الصور",
+        opt3: "شراكة وتعاون",
+        opt4: "أخرى",
+        lblMsg: "الرسالة *",
+        phMsg: "اكتب رسالتك هنا...",
+        submitBtn: "✉️ إرسال الرسالة",
+        footerNote: "جميع الحقوق محفوظة.",
+        recentHeader: "آخر الرسائل المحفوظة على هذا الجهاز:",
+        errRequired: "يرجى تعبئة جميع الحقول المطلوبة.",
+        okSent: "تم إرسال رسالتك بنجاح!",
+        okLocal: "تم حفظ الرسالة! جارٍ فتح البريد الإلكتروني للإرسال إلى africaarabiatrade@gmail.com..."
+      }
+    };
+
+    let currentLang = "en";
+
+    function setLang(lang) {
+      currentLang = lang;
+      const t = translations[lang];
+
+      document.documentElement.lang = lang;
+      document.documentElement.dir = t.dir;
+
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      document.getElementById("btn-ar").classList.toggle("active", lang === "ar");
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key]) el.textContent = t[key];
+      });
+
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-placeholder");
+        if (t[key]) el.setAttribute("placeholder", t[key]);
+      });
+
+      document.getElementById("whatsapp-top-btn").href = t.waUrl;
+      renderInbox();
+    }
+
+    const form = document.getElementById("inbox-form");
+    const statusMsg = document.getElementById("status-msg");
+    const inboxList = document.getElementById("inbox-list");
+    const STORAGE_KEY = "aat_bilingual_inbox_v1";
+
+    function showStatus(text, type) {
+      statusMsg.textContent = text;
+      statusMsg.className = `status-msg ${type}`;
+    }
+
+    function escapeHtml(str) {
+      const div = document.createElement("div");
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    function renderInbox() {
+      const items = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      const t = translations[currentLang];
+      if (!items.length) {
+        inboxList.innerHTML = "";
+        return;
+      }
+
+      inboxList.innerHTML =
+        `<strong style="font-size:0.85rem;color:#5c6b77;">${escapeHtml(t.recentHeader)}</strong>` +
+        items
+          .slice(0, 5)
+          .map(
+            (item) => `
+            <div class="inbox-item">
+              <div class="inbox-meta">
+                <span><strong>${escapeHtml(item.name)}</strong> (${escapeHtml(item.contact)})</span>
+                <span class="ltr-number">${escapeHtml(item.date)}</span>
+              </div>
+              <div style="font-size:0.8rem;color:#0f3d2e;font-weight:600;margin-bottom:4px;">
+                ${escapeHtml(item.topic)}
+              </div>
+              <div>${escapeHtml(item.message)}</div>
+            </div>
+          `
+          )
+          .join("");
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const t = translations[currentLang];
+
+      const payload = {
+        name: form.name.value.trim(),
+        contact: form.contact.value.trim(),
+        topic: form.topic.options[form.topic.selectedIndex].text,
+        message: form.message.value.trim(),
+        date: new Date().toLocaleString(currentLang === "ar" ? "ar-AE" : "en-GB")
+      };
+
+      if (!payload.name || !payload.contact || !payload.message) {
+        showStatus(t.errRequired, "error");
+        return;
+      }
+
+      const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      existing.unshift(payload);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(existing));
+      renderInbox();
+
+      const endpoint = form.getAttribute("action");
+
+      if (endpoint && endpoint.startsWith("https://")) {
+        try {
+          const res = await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(payload)
+          });
+          if (res.ok) {
+            showStatus(t.okSent, "success");
+            form.reset();
+            return;
+          }
+        } catch {}
+      }
+
+      // თუ გარე სერვისის URL არ არის მითითებული, ავტომატურად გახსნის ელფოსტის კლიენტს africaarabiatrade@gmail.com-ზე გასაგზავნად
+      showStatus(t.okLocal, "success");
+      const subject = encodeURIComponent(`[Africa Arabia Trade] ${payload.topic} - ${payload.name}`);
+      const body = encodeURIComponent(
+        `Name: ${payload.name}\nContact: ${payload.contact}\nSubject: ${payload.topic}\n\nMessage:\n${payload.message}`
+      );
+      window.location.href = `mailto:africaarabiatrade@gmail.com?subject=${subject}&body=${body}`;
+      form.reset();
+    });
+
+    renderInbox();
+  </script>
+</body>
+</html>
