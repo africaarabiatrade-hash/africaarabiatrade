@@ -24,6 +24,10 @@
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -165,20 +169,20 @@
       font-size: 1.4rem;
     }
 
-    .avocado-layout {
+    .product-layout {
       display: grid;
-      grid-template-columns: 1.15fr 1fr;
+      grid-template-columns: 1.1fr 1fr;
       gap: 24px;
       align-items: start;
     }
 
     @media (max-width: 820px) {
-      .avocado-layout {
+      .product-layout {
         grid-template-columns: 1fr;
       }
     }
 
-    .avocado-specs {
+    .product-specs {
       list-style: none;
       padding: 0;
       margin: 14px 0 0;
@@ -186,7 +190,7 @@
       gap: 8px;
     }
 
-    .avocado-specs li {
+    .product-specs li {
       background: var(--bg);
       padding: 10px 14px;
       border-radius: 10px;
@@ -194,18 +198,25 @@
       font-size: 0.95rem;
     }
 
-    [dir="rtl"] .avocado-specs li {
+    [dir="rtl"] .product-specs li {
       border-left: none;
       border-right: 4px solid var(--accent);
     }
 
-    .avocado-gallery {
+    .photo-gallery {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
       gap: 14px;
     }
 
-    .avocado-photo {
+    .photo-gallery-6 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .photo-card {
       margin: 0;
       background: var(--bg);
       border: 1px solid var(--border);
@@ -213,14 +224,14 @@
       overflow: hidden;
     }
 
-    .avocado-photo img {
+    .photo-card img {
       display: block;
       width: 100%;
       height: 190px;
       object-fit: cover;
     }
 
-    .avocado-photo figcaption {
+    .photo-card figcaption {
       padding: 8px 10px;
       font-size: 0.85rem;
       color: var(--muted);
@@ -311,7 +322,7 @@
       <div class="hero-actions">
         <a
           class="btn btn-whatsapp"
-          href="https://wa.me/971581394112?text=Hello%20Africa%20Arabia%20Trade%2C%20I%20would%20like%20to%20inquire%20about%20fresh%20avocados."
+          href="https://wa.me/971581394112?text=Hello%20Africa%20Arabia%20Trade%2C%20I%20would%20like%20to%20inquire%20about%20fresh%20avocados%20and%20vegetables."
           target="_blank"
           rel="noopener noreferrer"
           data-i18n="whatsappBtn"
@@ -319,37 +330,77 @@
           Chat on WhatsApp
         </a>
         <a class="btn btn-light" href="#avocado-section" data-i18n="avocadoBtn">Explore Avocados</a>
+        <a class="btn btn-light" href="#vegetables-section" data-i18n="vegBtn">Explore Vegetables</a>
       </div>
     </section>
 
     <section id="avocado-section" class="card">
       <h2 data-i18n="avocadoTitle">Export-Grade Fresh Avocados</h2>
-      <div class="avocado-layout">
+      <div class="product-layout">
         <div>
           <p data-i18n="avocadoText">
             We supply premium, carefully sorted avocados harvested from fertile high-altitude farms, packed to export standards for reliable arrival, rich oil content, and extended shelf life in Gulf and Middle Eastern markets.
           </p>
-          <ul class="avocado-specs">
+          <ul class="product-specs">
             <li data-i18n="spec1"><strong>Varieties:</strong> Hass &amp; Fuerte — creamy texture and high dry-matter quality.</li>
             <li data-i18n="spec2"><strong>Packaging:</strong> Export-ready ventilated cartons with size grading and cold-chain care.</li>
             <li data-i18n="spec3"><strong>Supply:</strong> Wholesale inquiries, sample lots, and regular shipment schedules.</li>
           </ul>
         </div>
 
-        <div class="avocado-gallery">
-          <figure class="avocado-photo">
+        <div class="photo-gallery">
+          <figure class="photo-card">
             <img src="./IMG_20250207_142043.jpg" alt="Fresh avocado batch 1" loading="lazy" />
             <figcaption data-i18n="cap1">Fresh Avocado Lot 1</figcaption>
           </figure>
-          <figure class="avocado-photo">
+          <figure class="photo-card">
             <img src="./IMG_20250207_142339.jpg" alt="Fresh avocado batch 2" loading="lazy" />
             <figcaption data-i18n="cap2">Fresh Avocado Lot 2</figcaption>
           </figure>
-          <figure class="avocado-photo">
+          <figure class="photo-card">
             <img src="./IMG_20250207_151938.jpg" alt="Fresh avocado batch 3" loading="lazy" />
             <figcaption data-i18n="cap3">Fresh Avocado Lot 3</figcaption>
           </figure>
         </div>
+      </div>
+    </section>
+
+    <section id="vegetables-section" class="card">
+      <h2 data-i18n="vegTitle">Fresh Export Vegetables</h2>
+      <p data-i18n="vegText">
+        We source and export fresh, quality-checked vegetables grown in East Africa for wholesale buyers, supermarkets, and food distributors across Arab markets, supported by careful sorting and export packaging.
+      </p>
+      <ul class="product-specs">
+        <li data-i18n="vegSpec1"><strong>Quality &amp; Grading:</strong> Selected fresh produce with uniform size and clean handling.</li>
+        <li data-i18n="vegSpec2"><strong>Export Readiness:</strong> Packed for air and sea logistics with cold-chain handling.</li>
+        <li data-i18n="vegSpec3"><strong>Orders:</strong> Bulk trade inquiries, seasonal availability, and custom buyer specifications.</li>
+      </ul>
+
+      <div class="photo-gallery-6">
+        <figure class="photo-card">
+          <img src="./IMG-20260111-WA0048.jpg" alt="Fresh vegetables lot 1" loading="lazy" />
+          <figcaption data-i18n="vegCap1">Fresh Vegetables 1</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="./IMG-20260111-WA0049.jpg" alt="Fresh vegetables lot 2" loading="lazy" />
+          <figcaption data-i18n="vegCap2">Fresh Vegetables 2</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="./IMG-20260111-WA0052.jpg" alt="Fresh vegetables lot 3" loading="lazy" />
+          <figcaption data-i18n="vegCap3">Fresh Vegetables 3</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="./IMG-20260111-WA0055.jpg" alt="Fresh vegetables lot 4" loading="lazy" />
+          <figcaption data-i18n="vegCap4">Fresh Vegetables 4</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="./IMG-20260111-WA0057.jpg" alt="Fresh vegetables lot 5" loading="lazy" />
+          <figcaption data-i18n="vegCap5">Fresh Vegetables 5</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="./IMG-20260111-WA0068.jpg" alt="Fresh vegetables lot 6" loading="lazy" />
+          <figcaption data-i18n="vegCap6">Fresh Vegetables 6</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -406,6 +457,7 @@
         heroDesc: "Direct trade bridge connecting trusted East African growers with importers, distributors, and markets across the Arab world.",
         whatsappBtn: "Chat on WhatsApp",
         avocadoBtn: "Explore Avocados",
+        vegBtn: "Explore Vegetables",
         avocadoTitle: "Export-Grade Fresh Avocados",
         avocadoText: "We supply premium, carefully sorted avocados harvested from fertile high-altitude farms, packed to export standards for reliable arrival, rich oil content, and extended shelf life in Gulf and Middle Eastern markets.",
         spec1: "<strong>Varieties:</strong> Hass &amp; Fuerte — creamy texture and high dry-matter quality.",
@@ -414,6 +466,17 @@
         cap1: "Fresh Avocado Lot 1",
         cap2: "Fresh Avocado Lot 2",
         cap3: "Fresh Avocado Lot 3",
+        vegTitle: "Fresh Export Vegetables",
+        vegText: "We source and export fresh, quality-checked vegetables grown in East Africa for wholesale buyers, supermarkets, and food distributors across Arab markets, supported by careful sorting and export packaging.",
+        vegSpec1: "<strong>Quality &amp; Grading:</strong> Selected fresh produce with uniform size and clean handling.",
+        vegSpec2: "<strong>Export Readiness:</strong> Packed for air and sea logistics with cold-chain handling.",
+        vegSpec3: "<strong>Orders:</strong> Bulk trade inquiries, seasonal availability, and custom buyer specifications.",
+        vegCap1: "Fresh Vegetables 1",
+        vegCap2: "Fresh Vegetables 2",
+        vegCap3: "Fresh Vegetables 3",
+        vegCap4: "Fresh Vegetables 4",
+        vegCap5: "Fresh Vegetables 5",
+        vegCap6: "Fresh Vegetables 6",
         contactTitle: "Direct Contact & Links",
         blogLabel: "Main Blog:",
         waLabel: "WhatsApp:",
@@ -432,6 +495,7 @@
         heroDesc: "جسر تجاري مباشر يربط المزارعين الموثوقين في شرق أفريقيا بالمستوردين والموزعين والأسواق في الدول العربية.",
         whatsappBtn: "تواصل عبر واتساب",
         avocadoBtn: "استكشف الأفوكادو",
+        vegBtn: "استكشف الخضروات",
         avocadoTitle: "أفوكادو طازج بمواصفات تصدير",
         avocadoText: "نوفر أفوكادو عالي الجودة يتم فرزه بعناية من مزارع المرتفعات الخصبة، ومعبأ وفق معايير التصدير لضمان وصول موثوق وقوام كريمي وفترة صلاحية مناسبة لأسواق الخليج والشرق الأوسط.",
         spec1: "<strong>الأصناف:</strong> هاس (Hass) وفويرتي (Fuerte) — قوام كريمي وجودة عالية.",
@@ -440,6 +504,17 @@
         cap1: "دفعة أفوكادو طازج ١",
         cap2: "دفعة أفوكادو طازج ٢",
         cap3: "دفعة أفوكادو طازج ٣",
+        vegTitle: "خضروات طازجة للتصدير",
+        vegText: "نوفر ونصدّر خضروات طازجة مختارة بعناية من شرق أفريقيا لتجار الجملة والسوبرماركت وموزعي المواد الغذائية في الأسواق العربية، مع فرز وتعبئة مناسبة للتصدير.",
+        vegSpec1: "<strong>الجودة والفرز:</strong> منتجات طازجة منتقاة بمقاسات متجانسة ومناولة نظيفة.",
+        vegSpec2: "<strong>جاهزية التصدير:</strong> تعبئة مناسبة للشحن الجوي والبحري مع مراعاة سلسلة التبريد.",
+        vegSpec3: "<strong>الطلبات:</strong> استفسارات الكميات التجارية، التوفر الموسمي، ومواصفات المشترين.",
+        vegCap1: "خضروات طازجة ١",
+        vegCap2: "خضروات طازجة ٢",
+        vegCap3: "خضروات طازجة ٣",
+        vegCap4: "خضروات طازجة ٤",
+        vegCap5: "خضروات طازجة ٥",
+        vegCap6: "خضروات طازجة ٦",
         contactTitle: "التواصل المباشر والروابط",
         blogLabel: "المدونة الرئيسية:",
         waLabel: "واتساب:",
