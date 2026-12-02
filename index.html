@@ -11,6 +11,7 @@
       --primary: #1f5c3b;
       --primary-dark: #15422a;
       --accent: #c58b2a;
+      --rose: #9e2a4b;
       --text: #1c241f;
       --muted: #5c6b62;
       --border: #dfe7e1;
@@ -198,9 +199,17 @@
       font-size: 0.95rem;
     }
 
+    .rose-specs li {
+      border-left-color: var(--rose);
+    }
+
     [dir="rtl"] .product-specs li {
       border-left: none;
       border-right: 4px solid var(--accent);
+    }
+
+    [dir="rtl"] .rose-specs li {
+      border-right-color: var(--rose);
     }
 
     .photo-gallery {
@@ -322,7 +331,7 @@
       <div class="hero-actions">
         <a
           class="btn btn-whatsapp"
-          href="https://wa.me/971581394112?text=Hello%20Africa%20Arabia%20Trade%2C%20I%20would%20like%20to%20inquire%20about%20fresh%20avocados%20and%20vegetables."
+          href="https://wa.me/971581394112?text=Hello%20Africa%20Arabia%20Trade%2C%20I%20would%20like%20to%20inquire%20about%20avocados%2C%20vegetables%2C%20and%20roses."
           target="_blank"
           rel="noopener noreferrer"
           data-i18n="whatsappBtn"
@@ -331,6 +340,7 @@
         </a>
         <a class="btn btn-light" href="#avocado-section" data-i18n="avocadoBtn">Explore Avocados</a>
         <a class="btn btn-light" href="#vegetables-section" data-i18n="vegBtn">Explore Vegetables</a>
+        <a class="btn btn-light" href="#roses-section" data-i18n="rosesBtn">Explore Roses</a>
       </div>
     </section>
 
@@ -404,6 +414,37 @@
       </div>
     </section>
 
+    <section id="roses-section" class="card">
+      <h2 data-i18n="rosesTitle">Export Roses &amp; Cut Flowers</h2>
+      <div class="product-layout">
+        <div>
+          <p data-i18n="rosesText">
+            We offer fresh, vibrant export roses grown in highland conditions ideal for strong stems, large blooms, and lasting vase life for florists, event suppliers, and floral wholesalers across Arab markets.
+          </p>
+          <ul class="product-specs rose-specs">
+            <li data-i18n="roseSpec1"><strong>Bloom &amp; Stems:</strong> Freshly harvested stems graded by length, head size, and color vibrancy.</li>
+            <li data-i18n="roseSpec2"><strong>Cold-Chain Care:</strong> Pre-cooled and packed in floral export boxes for fast air-freight delivery.</li>
+            <li data-i18n="roseSpec3"><strong>Wholesale &amp; Seasonal:</strong> Regular shipments, holiday/event demand, and custom order quantities.</li>
+          </ul>
+        </div>
+
+        <div class="photo-gallery">
+          <figure class="photo-card">
+            <img src="./291331.jpg" alt="Fresh export roses 1" loading="lazy" />
+            <figcaption data-i18n="roseCap1">Fresh Roses 1</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="./images.jpeg" alt="Fresh export roses 2" loading="lazy" />
+            <figcaption data-i18n="roseCap2">Fresh Roses 2</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="./roze-roze.jpg" alt="Fresh export roses 3" loading="lazy" />
+            <figcaption data-i18n="roseCap3">Fresh Roses 3</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <div class="grid-2">
       <section class="card">
         <h2 data-i18n="contactTitle">Direct Contact &amp; Links</h2>
@@ -458,6 +499,7 @@
         whatsappBtn: "Chat on WhatsApp",
         avocadoBtn: "Explore Avocados",
         vegBtn: "Explore Vegetables",
+        rosesBtn: "Explore Roses",
         avocadoTitle: "Export-Grade Fresh Avocados",
         avocadoText: "We supply premium, carefully sorted avocados harvested from fertile high-altitude farms, packed to export standards for reliable arrival, rich oil content, and extended shelf life in Gulf and Middle Eastern markets.",
         spec1: "<strong>Varieties:</strong> Hass &amp; Fuerte — creamy texture and high dry-matter quality.",
@@ -477,6 +519,14 @@
         vegCap4: "Fresh Vegetables 4",
         vegCap5: "Fresh Vegetables 5",
         vegCap6: "Fresh Vegetables 6",
+        rosesTitle: "Export Roses & Cut Flowers",
+        rosesText: "We offer fresh, vibrant export roses grown in highland conditions ideal for strong stems, large blooms, and lasting vase life for florists, event suppliers, and floral wholesalers across Arab markets.",
+        roseSpec1: "<strong>Bloom &amp; Stems:</strong> Freshly harvested stems graded by length, head size, and color vibrancy.",
+        roseSpec2: "<strong>Cold-Chain Care:</strong> Pre-cooled and packed in floral export boxes for fast air-freight delivery.",
+        roseSpec3: "<strong>Wholesale &amp; Seasonal:</strong> Regular shipments, holiday/event demand, and custom order quantities.",
+        roseCap1: "Fresh Roses 1",
+        roseCap2: "Fresh Roses 2",
+        roseCap3: "Fresh Roses 3",
         contactTitle: "Direct Contact & Links",
         blogLabel: "Main Blog:",
         waLabel: "WhatsApp:",
@@ -496,6 +546,7 @@
         whatsappBtn: "تواصل عبر واتساب",
         avocadoBtn: "استكشف الأفوكادو",
         vegBtn: "استكشف الخضروات",
+        rosesBtn: "استكشف الورود",
         avocadoTitle: "أفوكادو طازج بمواصفات تصدير",
         avocadoText: "نوفر أفوكادو عالي الجودة يتم فرزه بعناية من مزارع المرتفعات الخصبة، ومعبأ وفق معايير التصدير لضمان وصول موثوق وقوام كريمي وفترة صلاحية مناسبة لأسواق الخليج والشرق الأوسط.",
         spec1: "<strong>الأصناف:</strong> هاس (Hass) وفويرتي (Fuerte) — قوام كريمي وجودة عالية.",
@@ -515,6 +566,14 @@
         vegCap4: "خضروات طازجة ٤",
         vegCap5: "خضروات طازجة ٥",
         vegCap6: "خضروات طازجة ٦",
+        rosesTitle: "ورود وزهور قطف للتصدير",
+        rosesText: "نوفر ورودًا طازجة زاهية مزروعة في المرتفعات المناسبة لسيقان قوية ورؤوس متفتحة وعمر أطول في المزهرية، لتجار الزهور والمنظمين والموزعين في الأسواق العربية.",
+        roseSpec1: "<strong>الزهور والسيقان:</strong> سيقان مقطوفة طازجة ومفروزة حسب الطول وحجم الرأس وتناسق اللون.",
+        roseSpec2: "<strong>سلسلة التبريد:</strong> تبريد مسبق وتعبئة في صناديق تصدير للزهور لضمان شحن جوي سريع.",
+        roseSpec3: "<strong>الجملة والمواسم:</strong> شحنات منتظمة، طلبات المناسبات والأعياد، وكميات مخصصة.",
+        roseCap1: "ورود طازجة ١",
+        roseCap2: "ورود طازجة ٢",
+        roseCap3: "ورود طازجة ٣",
         contactTitle: "التواصل المباشر والروابط",
         blogLabel: "المدونة الرئيسية:",
         waLabel: "واتساب:",
